@@ -18,7 +18,7 @@
   "dependencies": {
     "@cooklang/cooklang": "^0.18.7",
     "@mealmind/contracts": "0.1.0",
-    "glob": "^13.0.6",
+    "glob": "^15.0.3",
     "zod": "^4.4.3"
   },
   "devDependencies": {
